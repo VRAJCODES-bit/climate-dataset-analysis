@@ -1,0 +1,3 @@
+GlobalTemperatures.csv
+*.csv
+!requirements.txt
